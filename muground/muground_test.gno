@@ -46,7 +46,7 @@ func TestCreateAndSettle(cur realm, t *testing.T) {
 	host := address("g1dphhxap3ta047h6lta047h6lta047h6l29pntm")
 	alice := address("g1v9kxjcm9x9047h6lta047h6lta047h6l888u6k")
 	bob := address("g1vfhkyv2lta047h6lta047h6lta047h6layw7nj")
-	pkgAddr := chain.PackageAddress("gno.land/r/muground")
+	pkgAddr := chain.PackageAddress("gno.land/r/g1zkpfj7hkdgcflt9s3jsd7ac7a6m6cdx76ntl2e/muground")
 	testing.IssueCoins(pkgAddr, chain.Coins{{"ugnot", 1000000}})
 
 	testing.SetRealm(testing.NewUserRealm(host))
@@ -78,7 +78,7 @@ func TestOverpayRefundedAndCapped(cur realm, t *testing.T) {
 	reset()
 	host := address("g1dphhxapjta047h6lta047h6lta047h6lz7syvs")
 	alice := address("g1v9kxjcm9xf047h6lta047h6lta047h6l07mkhk")
-	pkgAddr := chain.PackageAddress("gno.land/r/muground")
+	pkgAddr := chain.PackageAddress("gno.land/r/g1zkpfj7hkdgcflt9s3jsd7ac7a6m6cdx76ntl2e/muground")
 	testing.IssueCoins(pkgAddr, chain.Coins{{"ugnot", 1000000}})
 
 	testing.SetRealm(testing.NewUserRealm(host))
@@ -96,7 +96,7 @@ func TestCancelRefundsEveryone(cur realm, t *testing.T) {
 	reset()
 	host := address("g1dphhxapnta047h6lta047h6lta047h6lahlfkw")
 	alice := address("g1v9kxjcm9xd047h6lta047h6lta047h6lswgstk")
-	pkgAddr := chain.PackageAddress("gno.land/r/muground")
+	pkgAddr := chain.PackageAddress("gno.land/r/g1zkpfj7hkdgcflt9s3jsd7ac7a6m6cdx76ntl2e/muground")
 	testing.IssueCoins(pkgAddr, chain.Coins{{"ugnot", 1000000}})
 
 	testing.SetRealm(testing.NewUserRealm(host))
